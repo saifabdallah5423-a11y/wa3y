@@ -1,0 +1,92 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: system-ui;
+}
+
+:root {
+    --primary-color: #fff;
+    --font-color: #77e7e7;
+    --green: #18ff18;
+}
+
+.container {
+    min-height: 100vh;  
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    padding: 30px 100px;
+    /* width: 63%; */
+    direction: rtl;
+}
+
+.navbar h5 {
+    font-size: 1.8rem;
+    font-weight: 700;
+    text-transform: uppercase;
+}
+
+.navbar .message1,.message2 {
+    font-size: 1.2rem;
+    cursor: pointer;
+}
+
+.digite {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    height: 60vh;
+}
+
+.title {
+    font-size: 4rem;
+    padding: 50px;
+    background: var(--primary-color);
+    border-radius: 50%;
+    width: 200px;
+    height: 200px;
+    text-align: center;
+    box-shadow: 0 0 11px 20px var(--font-color),
+    0 0 40px 20px var(--font-color);
+}
+
+.day {
+    display: flex;
+    flex-direction: row;
+    margin-top: 70px;
+}
+
+.count {
+    color: var(--green);
+    font-weight: 900;
+    font-size: 3rem;
+}
+
+.day90 {
+    color: var(--font-color);
+    font-weight: 900;
+    font-size: 3rem;
+    display: block; 
+}
+
+#btn {
+    position: absolute;
+    bottom: 0;
+    margin-bottom: 20px;
+    border: none;
+    padding: 20px 150px;
+    border-radius: 8px;
+    font-size: 1.5rem;
+    font-weight: 700;
+    background-color: var(--font-color);
+    color: var(--primary-color);
+    cursor: pointer;
+}
+
+#btn:active {
+    background: var(--green);
+}
